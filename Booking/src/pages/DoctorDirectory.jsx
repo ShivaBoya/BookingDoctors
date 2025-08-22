@@ -9,7 +9,7 @@ export default function DoctorDirectory() {
   useEffect(() => {
     const fetchDoctors = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/doctors");
+        const res = await fetch("https://bookingbackend-dxfp.onrender.com/api/doctors");
         if (!res.ok) throw new Error("Failed to fetch doctors");
         const data = await res.json();
         setDoctors(data);

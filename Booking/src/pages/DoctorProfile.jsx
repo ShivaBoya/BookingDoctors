@@ -9,7 +9,7 @@ export default function DoctorProfile() {
   const [endTime, setEndTime] = useState("");
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/doctors/${id}`)
+    fetch(`https://bookingbackend-dxfp.onrender.com/api/doctors/${id}`)
       .then(res => res.json())
       .then(data => setDoctor(data));
   }, [id]);

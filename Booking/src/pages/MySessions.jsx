@@ -5,7 +5,7 @@ export default function MySessions() {
   const token = localStorage.getItem("token");
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/sessions/YOUR_USER_ID`, {
+    fetch(`https://bookingbackend-dxfp.onrender.com/api/sessions/YOUR_USER_ID`, {
       headers: { Authorization: `Bearer ${token}` }
     })
       .then(res => res.json())
